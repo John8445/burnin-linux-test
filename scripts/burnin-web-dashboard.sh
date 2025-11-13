@@ -24,6 +24,8 @@ generate_live_dashboard() {
         RAM_USAGE="N/A"
         LOAD_AVG="N/A"
         TEST_STATUS="No Data"
+        STATUS_COLOR="#999"
+        STATUS_ICON="❓"
     else
         # Get latest data from monitoring_data.csv
         LATEST_LINE=$(tail -1 "$MASTER_LOG")
